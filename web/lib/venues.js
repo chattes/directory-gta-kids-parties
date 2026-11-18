@@ -109,8 +109,9 @@ export const NEARBY_CITIES = {
   concord: ['vaughan', 'woodbridge', 'north-york'],
   woodbridge: ['vaughan', 'concord'],
   markham: ['scarborough', 'north-york', 'vaughan', 'pickering'],
-  pickering: ['scarborough', 'markham', 'whitby'],
-  whitby: ['pickering', 'markham'],
+  pickering: ['scarborough', 'markham', 'whitby', 'oshawa'],
+  whitby: ['pickering', 'markham', 'oshawa'],
+  oshawa: ['whitby', 'pickering'],
   aurora: ['vaughan', 'markham'],
 };
 

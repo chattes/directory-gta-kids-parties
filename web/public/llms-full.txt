@@ -1,6 +1,6 @@
 # Toronto Birthday Parties — Full Venue Catalogue
 
-> Complete machine-readable catalogue of 117 verified kids birthday party venues across the GTA. Updated 2026-11-06. See https://www.torontobirthdayparties.com/llms.txt for the site index.
+> Complete machine-readable catalogue of 117 verified kids birthday party venues across the GTA. Updated 2026-11-18. See https://www.torontobirthdayparties.com/llms.txt for the site index.
 
 ## Burlington (19 venues)
 
@@ -166,7 +166,7 @@
 - Phone: +12897688677
 - Website: https://soundsdjevents.com/
 
-## Toronto (16 venues)
+## Toronto (15 venues)
 
 ### Artventures Toronto Parliament
 - URL: https://www.torontobirthdayparties.com/venues/artventures-toronto-parliament
@@ -207,13 +207,6 @@
 - Phone: +16477824960
 - Website: http://www.frecklesworld.com/?utm_source=google&utm_medium=oragnic&utm_campaign=gmb
 - Kid-fit score: 5/5
-
-### Happy Kids Party Co.
-- URL: https://www.torontobirthdayparties.com/venues/happy-kids-party-co
-- Type: Children's party service, Children's entertainer, Entertainer, Party planner
-- Location: 
-- Package details: Mobile parties at homes and venues · Princess, K-pop Hunter, superhero and Miss Rachel-inspired character visits · face painting, glitter bars, dance, glow and painting parties · serves Durham Region, Toronto & GTA · ages and group sizes vary by package
-- Website: https://happykidspartyco.ca/
 
 ### JoJoFun Inc.
 - URL: https://www.torontobirthdayparties.com/venues/jojofun-inc
@@ -1169,3 +1162,12 @@
 - Phone: +14164252888
 - Website: https://www.happyplanetca.com/leaside-1
 - Kid-fit score: 5/5
+
+## Oshawa (1 venues)
+
+### Happy Kids Party Co.
+- URL: https://www.torontobirthdayparties.com/venues/happy-kids-party-co
+- Type: Children's entertainer, Children's party service, Entertainer, Party planner
+- Location: 809 Black Cherry Drive, Oshawa, ON L1K 0P3, Canada
+- Package details: Mobile parties at homes and venues · Princess, K-pop Hunter, superhero and Miss Rachel-inspired character visits · face painting, glitter bars, dance, glow and painting parties · serves Durham Region, Toronto & GTA · ages and group sizes vary by package
+- Website: https://happykidspartyco.ca/

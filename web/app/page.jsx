@@ -43,7 +43,7 @@ export default function HomePage() {
     },
     {
       q: 'Which cities are covered?',
-      a: `All 14 GTA cities with curated listings: ${cities
+      a: `All 17 GTA cities with curated listings: ${cities
         .slice(0, 8)
         .map((c) => c.name)
         .join(', ')} and more, each with its own page.`,
