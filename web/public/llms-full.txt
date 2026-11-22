@@ -1,6 +1,6 @@
 # Toronto Birthday Parties — Full Venue Catalogue
 
-> Complete machine-readable catalogue of 117 verified kids birthday party venues across the GTA. Updated 2026-11-18. See https://www.torontobirthdayparties.com/llms.txt for the site index.
+> Complete machine-readable catalogue of 118 verified kids birthday party venues across the GTA. Updated 2026-11-22. See https://www.torontobirthdayparties.com/llms.txt for the site index.
 
 ## Burlington (19 venues)
 
@@ -1171,3 +1171,14 @@
 - Location: 809 Black Cherry Drive, Oshawa, ON L1K 0P3, Canada
 - Package details: Mobile parties at homes and venues · Princess, K-pop Hunter, superhero and Miss Rachel-inspired character visits · face painting, glitter bars, dance, glow and painting parties · serves Durham Region, Toronto & GTA · ages and group sizes vary by package
 - Website: https://happykidspartyco.ca/
+
+## Richmond Hill (1 venues)
+
+### Oxford Art Academy
+- URL: https://www.torontobirthdayparties.com/venues/oxford-art-academy
+- Type: Art school, Art studio, Children's party service, Party planner
+- Location: 14 Oxford St, Unit 201C, Richmond Hill, ON L4C 0X6, Canada
+- Price level: Mid-range
+- Package details: 2.5 hours · up to 20 guests · two rooms (art room + party room) · $55/person up to 12 guests, $50/person for 13–20 (+HST) · all art supplies and a canvas per guest included · bring your own food, cake and decorations
+- Phone: +16475849653
+- Website: https://www.oxfordart.ca/

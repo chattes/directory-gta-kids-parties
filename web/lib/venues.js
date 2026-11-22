@@ -99,20 +99,21 @@ export const formatMonthYear = (iso) =>
 // Nearby cities for cross-linking hubs and ideas pages. Both directions are listed.
 export const NEARBY_CITIES = {
   toronto: ['north-york', 'scarborough', 'east-york', 'mississauga', 'vaughan', 'markham'],
-  'north-york': ['toronto', 'scarborough', 'vaughan', 'markham'],
+  'north-york': ['toronto', 'scarborough', 'vaughan', 'markham', 'richmond-hill'],
   scarborough: ['toronto', 'north-york', 'markham', 'pickering'],
   'east-york': ['toronto', 'north-york', 'scarborough'],
   mississauga: ['oakville', 'brampton', 'vaughan', 'toronto'],
   oakville: ['mississauga', 'brampton'],
   brampton: ['mississauga', 'vaughan', 'oakville'],
-  vaughan: ['brampton', 'north-york', 'markham', 'concord', 'woodbridge'],
+  vaughan: ['brampton', 'north-york', 'markham', 'concord', 'woodbridge', 'richmond-hill'],
   concord: ['vaughan', 'woodbridge', 'north-york'],
   woodbridge: ['vaughan', 'concord'],
-  markham: ['scarborough', 'north-york', 'vaughan', 'pickering'],
+  markham: ['scarborough', 'north-york', 'vaughan', 'pickering', 'richmond-hill'],
   pickering: ['scarborough', 'markham', 'whitby', 'oshawa'],
   whitby: ['pickering', 'markham', 'oshawa'],
   oshawa: ['whitby', 'pickering'],
-  aurora: ['vaughan', 'markham'],
+  aurora: ['vaughan', 'markham', 'richmond-hill'],
+  'richmond-hill': ['markham', 'vaughan', 'aurora', 'north-york'],
 };
 
 // Price sentence for a list of venues with a fromPrice, sorted lowest first.
