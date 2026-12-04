@@ -1,6 +1,6 @@
 # Toronto Birthday Parties — Full Venue Catalogue
 
-> Complete machine-readable catalogue of 118 verified kids birthday party venues across the GTA. Updated 2026-11-22. See https://www.torontobirthdayparties.com/llms.txt for the site index.
+> Complete machine-readable catalogue of 119 verified kids birthday party venues across the GTA. Updated 2026-12-04. See https://www.torontobirthdayparties.com/llms.txt for the site index.
 
 ## Burlington (19 venues)
 
@@ -1097,6 +1097,27 @@
 - Website: http://www.treehouseclubhouse.com/
 - Kid-fit score: 4/5
 
+## East York (2 venues)
+
+### Happy Planet Kids Indoor Playground & Party Leaside
+- URL: https://www.torontobirthdayparties.com/venues/happy-planet-kids-indoor-playground-party-leaside
+- Type: Indoor playground, Children's camp, Children's cafe, Children's party service, Event venue
+- Location: 1 Leaside Park Dr Unit 7-8, East York, ON M4H 1R1, Canada
+- Google rating: 4.9/5 from 382 reviews
+- Phone: +14164252888
+- Website: https://www.happyplanetca.com/leaside-1
+- Kid-fit score: 5/5
+
+### Wanda World
+- URL: https://www.torontobirthdayparties.com/venues/wanda-world
+- Type: Children's amusement center, Indoor playground, Event venue, Children's party service
+- Location: 28 Industrial St, Unit 206, East York, ON M4G 1Y9, Canada
+- Birthday party packages from $400 CAD
+- Price level: Premium
+- Package details: 2 hours (longer on request) · up to 40 guests (about 25 ideal) · whole space is private · story-driven, screen-free games and activities · custom music, a Wanda Card for every child, photos and a custom invitation included · $400 for 2 hours (birthday special) · bring your own food, cake and tableware
+- Phone: +16472400988
+- Website: https://www.wandaworld.ca/
+
 ## Milton (2 venues)
 
 ### Funvilla Milton
@@ -1150,17 +1171,6 @@
 - Package details: Packages from $299 · up to 10 kids · 2.5 hours
 - Phone: +19057276378
 - Website: http://kidscuckoosnest.com/
-- Kid-fit score: 5/5
-
-## East York (1 venues)
-
-### Happy Planet Kids Indoor Playground & Party Leaside
-- URL: https://www.torontobirthdayparties.com/venues/happy-planet-kids-indoor-playground-party-leaside
-- Type: Indoor playground, Children's camp, Children's cafe, Children's party service, Event venue
-- Location: 1 Leaside Park Dr Unit 7-8, East York, ON M4H 1R1, Canada
-- Google rating: 4.9/5 from 382 reviews
-- Phone: +14164252888
-- Website: https://www.happyplanetca.com/leaside-1
 - Kid-fit score: 5/5
 
 ## Oshawa (1 venues)

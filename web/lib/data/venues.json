@@ -3440,6 +3440,35 @@
    "summary": "Kids art birthday parties at a Richmond Hill art school: guided drawing or painting, neon/glow painting, jewellery, keychains, canvas art, clay, slime or mixed media. 2.5 hours, up to 20 guests, two rooms, supplies included.",
    "overview": "Oxford Art Academy is a creative art school in Richmond Hill offering drawing, painting and digital art classes for kids and teens (ages 4+), seasonal camps and art birthday parties. Party packages run about 2.5 hours across two rooms: an art activity room where a professional teacher leads a guided project, and a separate party room for cake, food and gifts. Guests choose from guided drawing and painting, neon or glow-in-the-dark painting, bracelet and jewellery making, custom keychains, canvas art, clay and sculpting, slime making, and mixed media crafts. Up to 20 guests; $55 per person for up to 12 guests and $50 per person for 13\u201320, plus HST. All art supplies and a canvas per guest are included, along with tables, chairs, covers and music. Guests bring their own food, cake, drinks and decorations; fridge and microwave access is available. A deposit secures the date and the final guest count is confirmed at least five days before.",
    "lastVerified": "2026-11-22"
+  },
+  {
+   "slug": "wanda-world",
+   "name": "Wanda World",
+   "tags": [
+    "Children's amusement center",
+    "Indoor playground",
+    "Event venue",
+    "Children's party service"
+   ],
+   "address": "28 Industrial St, Unit 206, East York, ON M4G 1Y9, Canada",
+   "city": "East York",
+   "postalCode": "M4G 1Y9",
+   "phone": "+16472400988",
+   "website": "https://www.wandaworld.ca/",
+   "rating": null,
+   "reviews": 0,
+   "priceLevel": "$$$",
+   "lat": null,
+   "lng": null,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wanda%20World%2C%2028%20Industrial%20St%20Unit%20206%2C%20East%20York%2C%20ON%20M4G%201Y9",
+   "partyDetails": "2 hours (longer on request) \u00b7 up to 40 guests (about 25 ideal) \u00b7 whole space is private \u00b7 story-driven, screen-free games and activities \u00b7 custom music, a Wanda Card for every child, photos and a custom invitation included \u00b7 $400 for 2 hours (birthday special) \u00b7 bring your own food, cake and tableware",
+   "fromPrice": 400,
+   "priceBucket": "250-500",
+   "kidReviewPct": 0,
+   "kidFit": null,
+   "summary": "Private, screen-free story play parties in Leaside for ages 3\u201311. Two hours where the birthday child is the hero of a guided story with real games, custom music and a Wanda Card for every guest. Up to 40 people; $400 for 2 hours.",
+   "overview": "Wanda World is a screen-free, story-driven indoor play space in Leaside (East York), Toronto, for children aged 3 to 11. Birthday parties run about two hours, longer on request, and the space is yours alone \u2014 there are no drop-in families during your slot. A guide leads the group through a story with hands-on, off-screen games, with music customised to the birthday child; every guest gets a pack of Wanda Cards, and the team takes photos and designs a custom invitation. Around 25 guests (kids and adults) is ideal; 40 is the maximum. Bring your own food, cake and tableware, with a small snack menu available at extra cost. The current price is $400 for a two-hour party as a birthday special. The venue is at 28 Industrial St, Unit 206.",
+   "lastVerified": "2026-12-04"
   }
  ],
  "cities": {
@@ -3482,7 +3511,8 @@
    "playcious-vaughan"
   ],
   "East York": [
-   "happy-planet-kids-indoor-playground-party-leaside"
+   "happy-planet-kids-indoor-playground-party-leaside",
+   "wanda-world"
   ],
   "Markham": [
    "doodoo-kids-playground",
