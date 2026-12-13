@@ -22,7 +22,7 @@ const byCity = Object.entries(cities)
 const venueBlock = (v) => {
   const lines = [`### ${v.name}`, `- URL: ${SITE}/venues/${v.slug}`];
   lines.push(`- Type: ${v.tags.join(', ')}`);
-  lines.push(`- Location: ${v.address}`);
+  lines.push(`- Location: ${v.address || v.city}`);
   if (v.rating) lines.push(`- Google rating: ${v.rating}/5 from ${v.reviews} reviews`);
   if (v.fromPrice) lines.push(`- Birthday party packages from $${v.fromPrice} CAD`);
   if (v.priceLevel && priceLabel[v.priceLevel]) lines.push(`- Price level: ${priceLabel[v.priceLevel]}`);
