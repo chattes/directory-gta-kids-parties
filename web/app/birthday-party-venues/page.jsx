@@ -1,10 +1,15 @@
+import { socialMeta } from '@/lib/social';
 import Link from 'next/link';
 import { cities } from '@/lib/venues';
 
+const title = 'Kids Birthday Party Venues by City';
+const description =
+  'Browse kids birthday party venues across every GTA city — Toronto, Mississauga, Scarborough, Vaughan, Brampton, Markham and more.';
+
 export const metadata = {
-  title: 'Kids Birthday Party Venues by City',
-  description:
-    'Browse kids birthday party venues across every GTA city — Toronto, Mississauga, Scarborough, Vaughan, Brampton, Markham and more.',
+  title,
+  description,
+  ...socialMeta({ title, description, path: '/birthday-party-venues' }),
 };
 
 export default function CityIndexPage() {

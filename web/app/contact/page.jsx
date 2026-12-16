@@ -1,11 +1,16 @@
+import { socialMeta } from '@/lib/social';
 import ContactForm from '@/components/ContactForm';
 import { SITE_URL } from '@/lib/site';
 
+const title = 'Contact — Feedback & List Your Business';
+const description =
+  'Contact Toronto Birthday Parties — send feedback and suggestions, or list your kids party venue in our GTA directory.';
+
 export const metadata = {
-  title: 'Contact — Feedback & List Your Business',
-  description:
-    'Contact Toronto Birthday Parties — send feedback and suggestions, or list your kids party venue in our GTA directory.',
+  title,
+  description,
   alternates: { canonical: `${SITE_URL}/contact` },
+  ...socialMeta({ title, description, path: '/contact' }),
 };
 
 const EMAIL = 'feedback@torontobirthdayparties.com';

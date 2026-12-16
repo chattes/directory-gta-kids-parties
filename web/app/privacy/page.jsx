@@ -1,10 +1,15 @@
+import { socialMeta } from '@/lib/social';
 import Link from 'next/link';
 import { SITE_NAME } from '@/lib/site';
 
+const title = 'Privacy';
+const description =
+  'How Toronto Birthday Parties uses cookies and third-party advertising, including Google AdSense.';
+
 export const metadata = {
-  title: 'Privacy',
-  description:
-    'How Toronto Birthday Parties uses cookies and third-party advertising, including Google AdSense.',
+  title,
+  description,
+  ...socialMeta({ title, description, path: '/privacy' }),
 };
 
 export default function PrivacyPage() {

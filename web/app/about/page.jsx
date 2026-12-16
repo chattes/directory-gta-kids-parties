@@ -1,11 +1,16 @@
+import { socialMeta } from '@/lib/social';
 import Link from 'next/link';
 import { venues, cities } from '@/lib/venues';
 import { SITE_NAME } from '@/lib/site';
 
+const title = 'About';
+const description =
+  'Who curates Toronto Birthday Parties, how venues are verified, and how to list, update or remove a venue.';
+
 export const metadata = {
-  title: 'About',
-  description:
-    'Who curates Toronto Birthday Parties, how venues are verified, and how to list, update or remove a venue.',
+  title,
+  description,
+  ...socialMeta({ title, description, path: '/about' }),
 };
 
 export default function AboutPage() {
