@@ -5,6 +5,7 @@ import KidFitMeter from '@/components/KidFitMeter';
 import { venues, getVenue, getVenuesByCity, primaryTag, priceLabel, kidFitInfo, formatDate } from '@/lib/venues';
 import { citySlug } from '@/lib/util';
 import { SITE_URL } from '@/lib/site';
+import { socialMeta } from '@/lib/social';
 
 export function generateStaticParams() {
   return venues.map((v) => ({ slug: v.slug }));
@@ -14,14 +15,17 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const v = getVenue(slug);
   if (!v) return {};
-  return {
-    title: `${v.name} — Kids Birthday Party Venue in ${v.city}`,
-    description: v.summary
-      ? v.summary
-      : `${v.name} is a ${primaryTag(v).toLowerCase()} in ${v.city}, Ontario${
+  const title = `${v.name} — Kids Birthday Party Venue in ${v.city}`;
+  const description = v.summary
+    ? v.summary
+    : `${v.name} is a ${primaryTag(v).toLowerCase()} in ${v.city}, Ontario${
           v.rating ? ` rated ${v.rating.toFixed(1)}★ from ${v.reviews.toLocaleString('en-CA')} Google reviews` : ''
-        }. Verified birthday party venue — contact details, packages and location.`,
+        }. Verified birthday party venue — contact details, packages and location.`;
+  return {
+    title,
+    description,
     alternates: { canonical: `${SITE_URL}/venues/${slug}` },
+    ...socialMeta({ title, description, path: `/venues/${slug}`, image: `venue/${slug}` }),
   };
 }
 

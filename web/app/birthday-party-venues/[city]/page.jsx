@@ -7,6 +7,7 @@ import KidFitMeter from '@/components/KidFitMeter';
 import { IDEA_CITIES } from '@/lib/ideas';
 import { citySlug } from '@/lib/util';
 import { SITE_URL } from '@/lib/site';
+import { socialMeta, lastChecked } from '@/lib/social';
 
 export function generateStaticParams() {
   return cities.map((c) => ({ city: c.slug }));
@@ -17,10 +18,20 @@ export async function generateMetadata({ params }) {
   const c = cities.find((x) => x.slug === city);
   if (!c) return {};
   const name = c.name;
+  const title = `Kids Birthday Party Venues in ${name} (${c.count} Curated)`;
+  const description = `The best kids birthday party venues in ${name}, Ontario — indoor playgrounds, trampoline parks and party spaces. Compare and contact venues directly.`;
   return {
-    title: `Kids Birthday Party Venues in ${name} (${c.count} Curated)`,
-    description: `The best kids birthday party venues in ${name}, Ontario — indoor playgrounds, trampoline parks and party spaces. Compare and contact venues directly.`,
+    title,
+    description,
     alternates: { canonical: `${SITE_URL}/birthday-party-venues/${city}` },
+    ...socialMeta({
+      title,
+      description,
+      path: `/birthday-party-venues/${city}`,
+      image: `city/${city}`,
+      type: 'article',
+      modifiedTime: lastChecked(getVenuesByCity(city)),
+    }),
   };
 }
 

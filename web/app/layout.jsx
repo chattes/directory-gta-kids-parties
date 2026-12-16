@@ -4,11 +4,13 @@ import { Analytics } from '@vercel/analytics/next';
 import SiteNav from '@/components/SiteNav';
 import UmamiAnalytics from '@/components/UmamiAnalytics';
 import { SITE_URL, SITE_NAME } from '@/lib/site';
+import { venues } from '@/lib/venues';
+import { socialMeta, homeDescription, HOME_TITLE } from '@/lib/social';
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Toronto Birthday Parties — Kids Party Venues Across the GTA',
+    default: HOME_TITLE,
     template: `%s | ${SITE_NAME}`,
   },
   description:
@@ -19,18 +21,8 @@ export const metadata = {
       'application/rss+xml': '/feed.xml',
     },
   },
-  openGraph: {
-    type: 'website',
-    locale: 'en_CA',
-    siteName: SITE_NAME,
-    title: 'Toronto Birthday Parties — Kids Party Venues Across the GTA',
-    description:
-      '92 hand-curated kids birthday party venues across the GTA — verified party packages, ratings and pricing, searchable by city.',
-    images: ['/og-image.png'],
-  },
-  twitter: {
-    card: 'summary_large_image',
-  },
+  // Fallback for pages that do not set their own tags.
+  ...socialMeta({ title: HOME_TITLE, description: homeDescription(venues.length), path: '/' }),
   verification: {
     // `pinterest` is not a supported key here — it renders nothing. Use `other`
     // so the tag actually makes it into <head>.
@@ -43,7 +35,7 @@ const organizationJsonLd = {
   '@type': 'Organization',
   name: SITE_NAME,
   url: SITE_URL,
-  logo: `${SITE_URL}/og-image.png`,
+  logo: `${SITE_URL}/og/site/home`,
   description:
     'A hand-curated directory of kids birthday party venues across the Greater Toronto Area, verified for real party packages.',
   email: 'feedback@torontobirthdayparties.com',

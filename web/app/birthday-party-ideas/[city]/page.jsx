@@ -5,6 +5,7 @@ import KidFitMeter from '@/components/KidFitMeter';
 import { cities, kidFitInfo, rankPicks, displayName, nearbyCities, priceSentence } from '@/lib/venues';
 import { IDEA_CITIES, ideaGroups, ideaVenues, ideaAreas, cityFacts, ageVenues, AGE_BANDS } from '@/lib/ideas';
 import { SITE_URL } from '@/lib/site';
+import { socialMeta, lastChecked } from '@/lib/social';
 
 export const dynamicParams = false;
 
@@ -24,14 +25,24 @@ export async function generateMetadata({ params }) {
   const c = getCity(city);
   if (!c) return {};
   const f = cityFacts(city);
-  return {
-    title: `Birthday Party Ideas in ${c.name} (${f.monthYear})`,
-    description: `Birthday party ideas in ${c.name}, Ontario, grouped by activity and age. ${plural(
+  const title = `Birthday Party Ideas in ${c.name} (${f.monthYear})`;
+  const description = `Birthday party ideas in ${c.name}, Ontario, grouped by activity and age. ${plural(
       f.count,
       'venue',
       'venues'
-    )} with party details, last checked ${f.lastLabel}.`,
+    )} with party details, last checked ${f.lastLabel}.`;
+  return {
+    title,
+    description,
     alternates: { canonical: `${SITE_URL}/birthday-party-ideas/${city}` },
+    ...socialMeta({
+      title,
+      description,
+      path: `/birthday-party-ideas/${city}`,
+      image: `ideas/${city}`,
+      type: 'article',
+      modifiedTime: lastChecked(ideaVenues(city)),
+    }),
   };
 }
 
