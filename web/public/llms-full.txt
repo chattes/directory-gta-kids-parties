@@ -1,6 +1,6 @@
 # Toronto Birthday Parties — Full Venue Catalogue
 
-> Complete machine-readable catalogue of 119 verified kids birthday party venues across the GTA. Updated 2026-12-04. See https://www.torontobirthdayparties.com/llms.txt for the site index.
+> Complete machine-readable catalogue of 120 verified kids birthday party venues across the GTA. Updated 2026-12-20. See https://www.torontobirthdayparties.com/llms.txt for the site index.
 
 ## Burlington (19 venues)
 
@@ -166,7 +166,7 @@
 - Phone: +12897688677
 - Website: https://soundsdjevents.com/
 
-## Toronto (15 venues)
+## Toronto (16 venues)
 
 ### Artventures Toronto Parliament
 - URL: https://www.torontobirthdayparties.com/venues/artventures-toronto-parliament
@@ -299,6 +299,15 @@
 - Phone: +16478125622
 - Website: https://partyto.ca/
 - Kid-fit score: 4/5
+
+### Children Bubble Party Toronto
+- URL: https://www.torontobirthdayparties.com/venues/children-bubble-party-toronto
+- Type: Children's party service, Children's entertainer, Entertainer
+- Location: 
+- Google rating: 4.7/5 from 23 reviews
+- Package details: Mobile shows at homes, condo party rooms, halls, community centres and outdoors · giant bubbles, fire and smoke bubbles, each child goes inside a giant bubble · also foam parties, magic, science, puppet and character shows · serves Toronto & GTA
+- Phone: +14165663928
+- Website: https://www.childrenbubblepartytoronto.com/
 
 ### Teddy Bear Workshop
 - URL: https://www.torontobirthdayparties.com/venues/teddy-bear-workshop
