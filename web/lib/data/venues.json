@@ -3359,6 +3359,34 @@
    "lastVerified": null
   },
   {
+   "slug": "children-bubble-party-toronto",
+   "name": "Children Bubble Party Toronto",
+   "tags": [
+    "Children's party service",
+    "Children's entertainer",
+    "Entertainer"
+   ],
+   "address": "",
+   "city": "Toronto",
+   "postalCode": "",
+   "phone": "+14165663928",
+   "website": "https://www.childrenbubblepartytoronto.com/",
+   "rating": 4.7,
+   "reviews": 23,
+   "priceLevel": "",
+   "lat": null,
+   "lng": null,
+   "mapsUrl": "",
+   "partyDetails": "Mobile shows at homes, condo party rooms, halls, community centres and outdoors \u00b7 giant bubbles, fire and smoke bubbles, each child goes inside a giant bubble \u00b7 also foam parties, magic, science, puppet and character shows \u00b7 serves Toronto & GTA",
+   "fromPrice": null,
+   "priceBucket": null,
+   "kidReviewPct": 0,
+   "kidFit": null,
+   "summary": "Mobile children's entertainers serving Toronto and the GTA. Interactive bubble shows where kids chase giant bubbles and each child steps inside one, plus foam parties, magic, science, puppet and character shows. They come to homes and party rooms, no storefront. Call or text to check availability.",
+   "overview": "Children Bubble Party Toronto is a mobile children's entertainment company that brings bubble shows and bubble parties to birthday parties, family celebrations, daycares and community events. Shows can run indoors (homes, condo party rooms, banquet halls, community centres) or outdoors (backyards, parks, festivals). A bubble show includes giant floating bubbles, bubbles inside bubbles, fire and smoke bubbles, bubble tricks, and every child getting to stand inside a giant bubble. They also offer foam parties, magic shows, science shows, puppet shows, party characters, face painting, caricature artists, party games and inflatable rentals. Service area covers 24 GTA communities including Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Pickering, Ajax and Whitby. Booking is by phone, text or email; packages and pricing are not listed on their website.",
+   "lastVerified": "2026-12-20"
+  },
+  {
    "slug": "the-ivory-room",
    "name": "The Ivory Room",
    "tags": [
@@ -3586,6 +3614,7 @@
    "artventures-toronto-parliament",
    "bibbity-bobbity-princess-parties",
    "centreville-amusement-park",
+   "children-bubble-party-toronto",
    "freckles-world-children-s-party-entertainment-toronto",
    "jojofun-inc",
    "jump-for-joy-play-centre",
