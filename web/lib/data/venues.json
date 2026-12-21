@@ -3040,6 +3040,32 @@
    "lastVerified": null
   },
   {
+   "slug": "wescape-escape-rooms",
+   "name": "Wescape Escape Rooms",
+   "tags": [
+    "Escape room center"
+   ],
+   "address": "180 Winges Rd Unit 9&10, Vaughan, ON L4L 9L9, Canada",
+   "city": "Vaughan",
+   "postalCode": "L4L 9L9",
+   "phone": "+19058518888",
+   "website": "https://www.wescape.ca/",
+   "rating": 5.0,
+   "reviews": 74,
+   "priceLevel": "",
+   "lat": 43.7870183,
+   "lng": -79.5485338,
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wescape%20Escape%20Rooms%2C%20180%20Winges%20Rd%20Unit%209%2610%2C%20Vaughan%2C%20ON%20L4L%209L9",
+   "partyDetails": "The Mana Surge: private 60-minute game \u00b7 2 to 8 players \u00b7 interactive wands \u00b7 CAD $37.99 per player before tax \u00b7 birthday groups book through the event enquiry form \u00b7 confirm age and supervision for your game with Wescape",
+   "fromPrice": null,
+   "priceBucket": null,
+   "kidReviewPct": 0,
+   "kidFit": null,
+   "summary": "Escape rooms in Vaughan; The Mana Surge is a private 60-minute game for 2 to 8 players with interactive wands, $37.99 per player. Birthday groups book through the event enquiry form.",
+   "overview": "Wescape Escape Rooms is an escape room centre at 180 Winges Rd, Units 9 and 10, in Vaughan (North Entrance). Its game The Mana Surge is a private 60-minute room for 2 to 8 players that uses interactive wands, priced at CAD $37.99 per player before tax. Birthday parties and group events are arranged through the Events enquiry form; families should confirm age and supervision requirements for their chosen game with Wescape. Rated 5.0 from 74 Google reviews.",
+   "lastVerified": "2026-12-21"
+  },
+  {
    "slug": "playtopia-burlington",
    "name": "Playtopia Burlington",
    "tags": [
@@ -3636,7 +3662,8 @@
    "pixel-pulse-playzone",
    "playtopia",
    "sandbox-vr",
-   "space-center-playground"
+   "space-center-playground",
+   "wescape-escape-rooms"
   ],
   "Whitby": [
    "aspire-climbing-whitby",

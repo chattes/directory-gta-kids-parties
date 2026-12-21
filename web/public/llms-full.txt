@@ -1,6 +1,6 @@
 # Toronto Birthday Parties — Full Venue Catalogue
 
-> Complete machine-readable catalogue of 120 verified kids birthday party venues across the GTA. Updated 2026-12-20. See https://www.torontobirthdayparties.com/llms.txt for the site index.
+> Complete machine-readable catalogue of 121 verified kids birthday party venues across the GTA. Updated 2026-12-21. See https://www.torontobirthdayparties.com/llms.txt for the site index.
 
 ## Burlington (19 venues)
 
@@ -770,7 +770,7 @@
 - Website: https://www.the-bubble.ca/
 - Kid-fit score: 4/5
 
-## Vaughan (8 venues)
+## Vaughan (9 venues)
 
 ### Another World VR Arena Vaughan
 - URL: https://www.torontobirthdayparties.com/venues/another-world-vr-arena-vaughan
@@ -850,6 +850,15 @@
 - Phone: +14372868801
 - Website: https://space-center.ca/
 - Kid-fit score: 5/5
+
+### Wescape Escape Rooms
+- URL: https://www.torontobirthdayparties.com/venues/wescape-escape-rooms
+- Type: Escape room center
+- Location: 180 Winges Rd Unit 9&10, Vaughan, ON L4L 9L9, Canada
+- Google rating: 5/5 from 74 reviews
+- Package details: The Mana Surge: private 60-minute game · 2 to 8 players · interactive wands · CAD $37.99 per player before tax · birthday groups book through the event enquiry form · confirm age and supervision for your game with Wescape
+- Phone: +19058518888
+- Website: https://www.wescape.ca/
 
 ## Oakville (7 venues)
 
