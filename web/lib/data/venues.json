@@ -3439,6 +3439,33 @@
    "lastVerified": null
   },
   {
+   "slug": "jumbo-jumps",
+   "name": "Jumbo Jumps",
+   "tags": [
+    "Party equipment rental service",
+    "Children's party service"
+   ],
+   "address": "",
+   "city": "Toronto",
+   "postalCode": "",
+   "phone": "+14163169857",
+   "website": "https://jumbojumps.ca/",
+   "rating": 5.0,
+   "reviews": 11,
+   "priceLevel": "",
+   "lat": null,
+   "lng": null,
+   "mapsUrl": "",
+   "partyDetails": "Mobile rentals delivered to homes, parks and halls \u00b7 bouncy castles from $249, inflatable games from $179, wet and dry slides from $449, obstacle courses from $499 \u00b7 8 hours of use with delivery, setup and takedown included \u00b7 delivery fee by distance \u00b7 serves Toronto & GTA",
+   "fromPrice": 179,
+   "priceBucket": "<250",
+   "kidReviewPct": 0,
+   "kidFit": null,
+   "summary": "Bouncy castle and inflatable rentals delivered across Toronto and the GTA. Castles, castle and slide combos, obstacle courses, water slides and inflatable games, for 8 hours with setup and takedown included. They come to your home, park or hall, no storefront. Book online.",
+   "overview": "Jumbo Jumps is a mobile inflatable rental company that brings bouncy castles, castle and slide combos, obstacle courses, wet and dry slides and inflatable games to birthday parties, school fun fairs, church and company events. Every rental includes 8 hours of use plus delivery, setup and takedown. Bouncy castles start at $249, inflatable games at $179, slides at $449 and obstacle courses at $499. Delivery is priced by driving distance from their Toronto warehouse: $50 up to 48 km, $75 for 48 to 80 km and $100 for 80 to 97 km. They set up on grass, pavement and suitable indoor surfaces; a standard outlet is needed within 50 feet, and wet rentals need a hose within 25 feet. They carry $5 million liability insurance and are TSSA licensed for public events. Service area includes Toronto, Vaughan, Mississauga, Oakville, Burlington, Brampton, Markham, Richmond Hill, Pickering, Ajax, Whitby, Oshawa, Aurora and Newmarket. Open 9 am to 9 pm, seven days a week; booking is online, by phone or by email.",
+   "lastVerified": "2026-12-26"
+  },
+  {
    "slug": "teddy-bear-workshop",
    "name": "Teddy Bear Workshop",
    "tags": [
@@ -3643,6 +3670,7 @@
    "children-bubble-party-toronto",
    "freckles-world-children-s-party-entertainment-toronto",
    "jojofun-inc",
+   "jumbo-jumps",
    "jump-for-joy-play-centre",
    "kidnasium-lawrence-park",
    "kids-fun-town",
